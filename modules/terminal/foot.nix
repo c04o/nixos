@@ -6,11 +6,11 @@
     settings = {
       main = {
         # font & size
-        font = "JetBrainsMono Nerd Font:size=11";
+        font = "JetBrainsMono Nerd Font:size=14";
         pad = "8x8"; # internal padding
       };
 
-      colors-dark.alpha = "0.9"; # backgrond transparency
+      # colors-dark.alpha = "0.9"; # backgrond transparency
 
       # other sane defaults
       scrollback = {
