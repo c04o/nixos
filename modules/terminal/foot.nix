@@ -6,7 +6,7 @@
     settings = {
       main = {
         # font & size
-        font = "JetBrainsMono Nerd Font:size=14";
+        font = "JetBrainsMono Nerd Font:size=15";
         pad = "8x8"; # internal padding
       };
 
