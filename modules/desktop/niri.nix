@@ -40,7 +40,7 @@
       }
 
       layout {
-          gaps 8
+          gaps 0
           center-focused-column "never"
 
           default-column-width { proportion 0.5; }
@@ -53,14 +53,14 @@
 
           focus-ring {
               off
-              width 1.5
+              width 1
               active-color "#cba6f7"
               inactive-color "#585b70"
           }
 
           border {
-              off
-              width 1.5
+              on
+              width 1
               active-color "#cba6f7"
               inactive-color "#585b70"
           }
@@ -102,30 +102,13 @@
       }
 
       window-rule {
-          geometry-corner-radius 12
+          // geometry-corner-radius 12
           clip-to-geometry true
       }
 
       window-rule {
           match app-id="steam" title=r#"^notificationtoasts_\d+_desktop$"#
           default-floating-position x=10 y=10 relative-to="bottom-right"
-      }
-
-      layer-rule {
-        match namespace=r#"^dms:.*"#
-
-        background-effect {
-          // blur true
-          xray false // blur windows below
-         }
-      }
-
-      window-rule {
-          match app-id="foot"
-          draw-border-with-background false
-          background-effect {
-              blur true
-          }
       }
 
       binds {
