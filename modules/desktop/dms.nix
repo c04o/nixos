@@ -1,7 +1,7 @@
 {inputs, ...}: {
   imports = [
     inputs.dms.homeModules.default
-    inputs.dms-plugin-registry.nixosModules.default
+    inputs.dms-plugin-registry.homeModules.default
   ];
   programs.dank-material-shell = {
     enable = true;
