@@ -120,7 +120,7 @@
 
           // other apps
           Mod+Return { spawn "foot"; } // terminal emulator
-          Mod+B { spawn "helium"; } // web browser
+          Mod+B { spawn "zen-beta"; } // web browser
           Mod+F { spawn "nautilus"; } // file explorer
 
           Mod+Shift+E { quit; } // quit niri
