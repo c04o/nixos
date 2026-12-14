@@ -6,7 +6,6 @@
   # explicitly import user modules relative to this file
   imports = [
     ./gtk.nix
-    inputs.catppuccin.homeModules.catppuccin
     (inputs.import-tree ./desktop)
     (inputs.import-tree ./terminal)
     (inputs.import-tree ./dev)
@@ -46,7 +45,6 @@
 
   catppuccin = {
     enable = true;
-    autoEnable = true;
     flavor = "mocha";
   };
 
